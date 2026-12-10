@@ -1,17 +1,17 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09 07:38 CT",
- "generated_ts": 1796823522,
- "kind": "snapshot",
+ "generated": "2026-12-09 19:16 CT",
+ "generated_ts": 1796865380,
+ "kind": "daily",
  "btc": {
-  "price": 49749.69,
-  "change_24h": 4.4795437229139035,
-  "change_7d": -15.473033690874704,
-  "high_24h": 49888.0,
-  "low_24h": 46159.55,
-  "sma20": 55550.9065,
-  "sma50": 66998.9972,
-  "sma200": 70252.0538,
+  "price": 49606.14,
+  "change_24h": 4.024080271486019,
+  "change_7d": -5.964790826939204,
+  "high_24h": 51081.43,
+  "low_24h": 46801.84,
+  "sma20": 55126.686,
+  "sma50": 66407.5812,
+  "sma200": 70140.7072,
   "trend": "Downtrend",
   "supports": [
    40810.66
@@ -37,249 +37,242 @@
   ],
   "candles": [
    {
-    "time": 1781308800,
-    "open": 63538.43,
-    "high": 64719.53,
-    "low": 63401.52,
-    "close": 64422.22
-   },
-   {
     "time": 1781395200,
     "open": 64424.98,
     "high": 65764.16,
-    "low": 63640.9,
-    "close": 65707.5
+    "low": 63640,
+    "close": 65706.62
    },
    {
     "time": 1781481600,
-    "open": 65702,
-    "high": 67254.01,
+    "open": 65704.23,
+    "high": 67264,
     "low": 65302.08,
-    "close": 66274.92
+    "close": 66276.8
    },
    {
     "time": 1781568000,
-    "open": 66265.84,
-    "high": 66940.32,
-    "low": 65302.1,
+    "open": 66276.79,
+    "high": 66944,
+    "low": 65300.03,
     "close": 65616.64
    },
    {
     "time": 1781654400,
     "open": 65616.64,
-    "high": 66378,
-    "low": 63866.37,
-    "close": 64452.66
+    "high": 66384.01,
+    "low": 63851.02,
+    "close": 64446.04
    },
    {
     "time": 1781740800,
-    "open": 64458.1,
-    "high": 64752.5,
-    "low": 62172.6,
+    "open": 64446.05,
+    "high": 64752.51,
+    "low": 62159.76,
     "close": 62879.01
    },
    {
     "time": 1781827200,
     "open": 62879.01,
-    "high": 63574,
-    "low": 62251.97,
-    "close": 63474.68
+    "high": 63595.93,
+    "low": 62246.24,
+    "close": 63475.2
    },
    {
     "time": 1781913600,
-    "open": 63459.45,
-    "high": 64309.95,
-    "low": 63139.3,
-    "close": 64244.25
+    "open": 63475.08,
+    "high": 64312.73,
+    "low": 63131.38,
+    "close": 64222.99
    },
    {
     "time": 1782000000,
-    "open": 64229.67,
-    "high": 64491.84,
-    "low": 63194.26,
-    "close": 63224.88
+    "open": 64223,
+    "high": 64508.4,
+    "low": 63171.19,
+    "close": 63235.63
    },
    {
     "time": 1782086400,
     "open": 63235.63,
-    "high": 65549.95,
-    "low": 63235.63,
+    "high": 65553.39,
+    "low": 63235.61,
     "close": 63950.61
    },
    {
     "time": 1782172800,
-    "open": 63934.04,
-    "high": 64198,
+    "open": 63950.61,
+    "high": 64211.95,
     "low": 61862.27,
     "close": 62644.86
    },
    {
     "time": 1782259200,
     "open": 62644.86,
-    "high": 63134.69,
-    "low": 59016.55,
-    "close": 60982.4
+    "high": 63156.34,
+    "low": 59010.74,
+    "close": 60983.13
    },
    {
     "time": 1782345600,
-    "open": 60988.31,
+    "open": 60983.14,
     "high": 61868.39,
-    "low": 58012.25,
-    "close": 59703.66
+    "low": 58000,
+    "close": 59703.65
    },
    {
     "time": 1782432000,
-    "open": 59709.23,
-    "high": 60652.26,
+    "open": 59703.66,
+    "high": 60660,
     "low": 58243.36,
-    "close": 60004.19
+    "close": 60002.53
    },
    {
     "time": 1782518400,
     "open": 60002.97,
-    "high": 60838.91,
+    "high": 60838.92,
     "low": 59765.1,
-    "close": 59934.59
+    "close": 59934.84
    },
    {
     "time": 1782604800,
     "open": 59934.84,
     "high": 60455,
-    "low": 58814.41,
-    "close": 59472.06
+    "low": 58810.11,
+    "close": 59474.01
    },
    {
     "time": 1782691200,
-    "open": 59478.79,
-    "high": 60694.03,
-    "low": 58836,
-    "close": 60160.4
+    "open": 59473.99,
+    "high": 60702.63,
+    "low": 58800,
+    "close": 60162.73
    },
    {
     "time": 1782777600,
-    "open": 60161.59,
+    "open": 60162.73,
     "high": 60191.99,
     "low": 58056,
     "close": 58523.93
    },
    {
     "time": 1782864000,
-    "open": 58541.56,
+    "open": 58523.93,
     "high": 61287.33,
-    "low": 57727.99,
+    "low": 57717.55,
     "close": 59961.45
    },
    {
     "time": 1782950400,
     "open": 59961.46,
-    "high": 62140.01,
-    "low": 59521.6,
+    "high": 62147.89,
+    "low": 59520.02,
     "close": 61484.02
    },
    {
     "time": 1783036800,
     "open": 61484.02,
-    "high": 62898,
+    "high": 62899.99,
     "low": 61162.79,
-    "close": 62520.23
+    "close": 62520.22
    },
    {
     "time": 1783123200,
-    "open": 62520.23,
+    "open": 62520.22,
     "high": 63410,
     "low": 62274.16,
-    "close": 63083.88
+    "close": 63086.45
    },
    {
     "time": 1783209600,
-    "open": 63086.45,
-    "high": 63938.05,
-    "low": 62385.08,
-    "close": 63583.52
+    "open": 63086.46,
+    "high": 63940.79,
+    "low": 62384.08,
+    "close": 63580.44
    },
    {
     "time": 1783296000,
-    "open": 63586.6,
-    "high": 64657.65,
-    "low": 61263.55,
-    "close": 63999.83
+    "open": 63580.45,
+    "high": 64658.85,
+    "low": 61250,
+    "close": 64001.84
    },
    {
     "time": 1783382400,
-    "open": 64010,
-    "high": 64270.45,
-    "low": 62607.98,
-    "close": 63294.54
+    "open": 64001.85,
+    "high": 64272.92,
+    "low": 62583,
+    "close": 63323.27
    },
    {
     "time": 1783468800,
     "open": 63322.07,
-    "high": 63719.19,
-    "low": 61457,
+    "high": 63720.88,
+    "low": 61453.09,
     "close": 62237.7
    },
    {
     "time": 1783555200,
-    "open": 62237.71,
-    "high": 63445.97,
-    "low": 61640,
-    "close": 63175.26
+    "open": 62237.7,
+    "high": 63448.46,
+    "low": 61636.05,
+    "close": 63175.25
    },
    {
     "time": 1783641600,
-    "open": 63178.4,
-    "high": 64664,
-    "low": 62866.82,
+    "open": 63175.25,
+    "high": 64669.42,
+    "low": 62865.01,
     "close": 64128.49
    },
    {
     "time": 1783728000,
-    "open": 64122.89,
-    "high": 64447.77,
+    "open": 64128.49,
+    "high": 64458.7,
     "low": 63769.84,
     "close": 63773.04
    },
    {
     "time": 1783814400,
     "open": 63773.05,
-    "high": 64235.99,
-    "low": 63600.39,
+    "high": 64250.56,
+    "low": 63588.2,
     "close": 63740.32
    },
    {
     "time": 1783900800,
-    "open": 63729.61,
-    "high": 64369.46,
+    "open": 63740.32,
+    "high": 64388.01,
     "low": 61750.9,
     "close": 62264.94
    },
    {
     "time": 1783987200,
-    "open": 62276.87,
+    "open": 62264.94,
     "high": 65055.04,
     "low": 62190.4,
-    "close": 64978.38
+    "close": 64988.64
    },
    {
     "time": 1784073600,
-    "open": 64996.16,
-    "high": 65559.07,
-    "low": 64431.52,
-    "close": 64713.72
+    "open": 64988.65,
+    "high": 65559.5,
+    "low": 64431.11,
+    "close": 64716.63
    },
    {
     "time": 1784160000,
-    "open": 64716.63,
-    "high": 64945.53,
-    "low": 63691.04,
-    "close": 63781.15
+    "open": 64712.04,
+    "high": 64946.07,
+    "low": 63690.78,
+    "close": 63770.6
    },
    {
     "time": 1784246400,
-    "open": 63767.62,
-    "high": 64349.96,
-    "low": 62457.45,
-    "close": 63889.66
+    "open": 63770.6,
+    "high": 64353.56,
+    "low": 62452.52,
+    "close": 63894
    },
    {
     "time": 1784332800,
@@ -293,19 +286,19 @@
     "open": 64796.36,
     "high": 64918.7,
     "low": 64238.08,
-    "close": 64680.53
+    "close": 64681.78
    },
    {
     "time": 1784505600,
-    "open": 64682.84,
-    "high": 65746.03,
+    "open": 64681.79,
+    "high": 65756.09,
     "low": 63702.01,
     "close": 65213.05
    },
    {
     "time": 1784592000,
-    "open": 65169.86,
-    "high": 66920,
+    "open": 65213.05,
+    "high": 66923.95,
     "low": 65106.79,
     "close": 66516.18
    },
@@ -605,10 +598,10 @@
    },
    {
     "time": 1788307200,
-    "open": 77398.69,
+    "open": 77398.7,
     "high": 77750,
     "low": 76219.18,
-    "close": 77119.79
+    "close": 77307.36
    },
    {
     "time": 1788393600,
@@ -1109,10 +1102,10 @@
    },
    {
     "time": 1794528000,
-    "open": 71369.53,
+    "open": 71369.9,
     "high": 71429.46,
-    "low": 64113.26,
-    "close": 64113.26
+    "low": 67555,
+    "close": 68236.54
    },
    {
     "time": 1794614400,
@@ -1292,192 +1285,195 @@
    {
     "time": 1796774400,
     "open": 47283.62,
-    "high": 49888,
+    "high": 51081.43,
     "low": 46801.84,
-    "close": 49716.41
+    "close": 50438.99
+   },
+   {
+    "time": 1796860800,
+    "open": 50437.22,
+    "high": 50437.22,
+    "low": 49568.43,
+    "close": 49608
    }
   ],
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823522,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865380,
   "source": "Coinbase Exchange public API"
  },
  "market": {
-  "total_mcap": 1816845462348.174,
-  "mcap_change_24h": 0.13540108869274972,
-  "btc_dominance": 55.11581092116305,
-  "eth_dominance": 9.938300897432246,
+  "total_mcap": 1813834531048.2637,
+  "mcap_change_24h": 0.5965560053607872,
+  "btc_dominance": 55.141241774412656,
+  "eth_dominance": 10.066009190710727,
   "top10": [
    {
     "rank": 1,
     "mcap_rank": 1,
     "symbol": "BTC",
     "name": "Bitcoin",
-    "price": 49730,
-    "change_24h": 4.75998,
-    "change_7d": -17.2688,
-    "mcap": 1000721756481
+    "price": 49635,
+    "change_24h": 4.6348,
+    "change_7d": -15.5166,
+    "mcap": 998815182337
    },
    {
     "rank": 2,
     "mcap_rank": 2,
     "symbol": "ETH",
     "name": "Ethereum",
-    "price": 1477.22,
-    "change_24h": 2.46454,
-    "change_7d": -12.3492,
-    "mcap": 180645735620
+    "price": 1491.65,
+    "change_24h": 4.50219,
+    "change_7d": -9.0159,
+    "mcap": 182410682362
    },
    {
     "rank": 3,
     "mcap_rank": 5,
     "symbol": "BNB",
     "name": "BNB",
-    "price": 457.94,
-    "change_24h": 2.9134,
-    "change_7d": -19.0623,
-    "mcap": 60223122080
+    "price": 452.15,
+    "change_24h": 1.28821,
+    "change_7d": -19.016,
+    "mcap": 59461964572
    },
    {
     "rank": 4,
     "mcap_rank": 6,
     "symbol": "XRP",
     "name": "XRP",
-    "price": 0.81134,
-    "change_24h": 1.49396,
-    "change_7d": -13.9535,
-    "mcap": 51720209939
+    "price": 0.807918,
+    "change_24h": 2.36826,
+    "change_7d": -12.7464,
+    "mcap": 51502009982
    },
    {
     "rank": 5,
     "mcap_rank": 7,
     "symbol": "SOL",
     "name": "Solana",
-    "price": 62.31,
-    "change_24h": 4.13941,
-    "change_7d": -14.6757,
-    "mcap": 37000940962
+    "price": 61.18,
+    "change_24h": 2.19301,
+    "change_7d": -12.8063,
+    "mcap": 36333733740
    },
    {
     "rank": 6,
     "mcap_rank": 9,
     "symbol": "TRX",
     "name": "TRON",
-    "price": 0.269545,
-    "change_24h": 0.89144,
-    "change_7d": -8.0706,
-    "mcap": 25628086799
+    "price": 0.271153,
+    "change_24h": 0.92309,
+    "change_7d": -6.8611,
+    "mcap": 25781129436
    },
    {
     "rank": 7,
     "mcap_rank": 10,
     "symbol": "HYPE",
     "name": "Hyperliquid",
-    "price": 64.55,
-    "change_24h": 9.08051,
-    "change_7d": -5.9646,
-    "mcap": 15334717135
+    "price": 63.29,
+    "change_24h": 6.67904,
+    "change_7d": -1.1502,
+    "mcap": 15036481906
    },
    {
     "rank": 8,
     "mcap_rank": 11,
     "symbol": "ZEC",
     "name": "Zcash",
-    "price": 795.47,
-    "change_24h": 6.70265,
-    "change_7d": -2.5272,
-    "mcap": 13591514854
+    "price": 787.37,
+    "change_24h": 3.17807,
+    "change_7d": 3.0357,
+    "mcap": 13453846856
    },
    {
     "rank": 9,
     "mcap_rank": 12,
     "symbol": "LEO",
     "name": "LEO Token",
-    "price": 9.1,
-    "change_24h": -0.77249,
-    "change_7d": -2.5027,
-    "mcap": 8366235148
+    "price": 9.09,
+    "change_24h": -0.08172,
+    "change_7d": -2.2643,
+    "mcap": 8359691229
    },
    {
     "rank": 10,
     "mcap_rank": 13,
     "symbol": "DOGE",
     "name": "Dogecoin",
-    "price": 0.04958437,
-    "change_24h": 1.44647,
-    "change_7d": -16.214,
-    "mcap": 7788951809
+    "price": 0.04859885,
+    "change_24h": 0.27209,
+    "change_7d": -15.5709,
+    "mcap": 7634473137
    }
   ],
   "sector_leaders": [
    {
     "name": "Derivatives",
-    "change_24h": 8.21873461117252
+    "change_24h": 6.421761276473779
+   },
+   {
+    "name": "AI Agents",
+    "change_24h": 6.307652281803726
    },
    {
     "name": "Perpetuals",
-    "change_24h": 7.369851735140183
+    "change_24h": 5.835846505505071
    },
    {
-    "name": "Decentralized Exchange (DEX)",
-    "change_24h": 6.176115343555062
-   },
-   {
-    "name": "Privacy Coins",
-    "change_24h": 5.978344653404362
+    "name": "Tokenized Stocks",
+    "change_24h": 5.259372101558178
    }
   ],
   "sector_laggards": [
    {
-    "name": "Wallets",
-    "change_24h": -4.211049875169907
-   },
-   {
-    "name": "Directed Acyclic Graph (DAG)",
-    "change_24h": -3.6174297407672142
-   },
-   {
     "name": "Data Availability",
-    "change_24h": -1.9612111228661158
+    "change_24h": -4.477789973047774
    },
    {
-    "name": "Yield Farming",
-    "change_24h": -1.916293532905998
+    "name": "Binance Launchpool",
+    "change_24h": -2.702692292601839
+   },
+   {
+    "name": "Tokenized Private Credit",
+    "change_24h": -1.4157383150983864
+   },
+   {
+    "name": "YZi Labs (Prev. Binance Labs) Portfolio",
+    "change_24h": -1.3576725551061446
    }
   ],
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823522,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865381,
   "source": "CoinGecko free API"
  },
  "derivatives": {
   "fallback_reason": "Binance: HTTP Error 451: ; Bybit: HTTP Error 403: Forbidden",
   "venue": "OKX",
-  "funding_rate_pct": 0.00039549450179,
+  "funding_rate_pct": -0.00436019294016,
   "funding_interval": "8h (OKX BTC-USDT perp)",
-  "oi_usd": 2256385679.9007,
-  "oi_change_pct": -8.759155902856087,
+  "oi_usd": 2384267785.9391,
+  "oi_change_pct": 5.667564157029559,
   "oi_scope": "OKX all BTC contracts, daily",
   "liq": {
-   "long_usd": 208631.43959,
-   "short_usd": 686265.2432400002,
+   "long_usd": 243278.24332,
+   "short_usd": 0.0,
    "count": 100,
-   "since": "Dec 09 07:09 CT",
+   "since": "Dec 09 18:52 CT",
    "scope": "OKX BTC-USDT perp only, most recent liquidation orders the free API returns (partial sample, not market-wide)"
   },
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823523,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865382,
   "source": "OKX public API"
  },
  "flows": {
-  "stablecoin_supply": 280158200516.16,
-  "stablecoin_change_7d": -435226056.84002686,
+  "stablecoin_supply": 280844640291.08,
+  "stablecoin_change_7d": 555719633.0800171,
   "stablecoin_series": [
-   {
-    "time": 1794268800,
-    "value": 289118796400
-   },
    {
     "time": 1794355200,
     "value": 288200080992
@@ -1592,7 +1588,11 @@
    },
    {
     "time": 1796774400,
-    "value": 280158200516.16
+    "value": 280210779309
+   },
+   {
+    "time": 1796860800,
+    "value": 280844640291.08
    }
   ],
   "etf": {
@@ -1600,18 +1600,18 @@
    "reason": "No free, key-less, reliable source for daily spot BTC ETF flows (Farside blocks scraping; others need keys)."
   },
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823523,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865382,
   "source": "DefiLlama stablecoins API"
  },
  "fng": {
   "value": 5,
   "label": "Extreme Fear",
-  "yesterday": 7,
-  "week_ago": 12,
+  "yesterday": 5,
+  "week_ago": 13,
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823523,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865382,
   "source": "alternative.me"
  },
  "calendar": {
@@ -1626,18 +1626,18 @@
   ],
   "note": "Hand-maintained. date/time are ET as published; 'utc' is what the site displays (converted to viewer's local time). Add CPI/jobs dates from bls.gov/schedule; only confirmed dates belong here.",
   "status": "ok",
-  "fetched": "2026-12-09 07:38 CT",
-  "fetched_ts": 1796823523,
+  "fetched": "2026-12-09 19:16 CT",
+  "fetched_ts": 1796865382,
   "source": "hand-maintained macro_calendar.json"
  },
  "changes": [
   {
    "dir": "up",
-   "text": "BTC $49,750, +5.09% vs last report ($47,341)"
+   "text": "BTC $49,606, +4.78% vs last report ($47,341)"
   },
   {
    "dir": "up",
-   "text": "Total market cap +3.85%; BTC dominance +0.80 pts to 55.1%"
+   "text": "Total market cap +3.68%; BTC dominance +0.83 pts to 55.1%"
   },
   {
    "dir": "dn",
@@ -1645,11 +1645,11 @@
   },
   {
    "dir": "flat",
-   "text": "Funding -0.0004% \u2192 +0.0004%"
+   "text": "Funding -0.0004% \u2192 -0.0044%"
   },
   {
    "dir": "up",
-   "text": "Stablecoin supply +$765M since last report"
+   "text": "Stablecoin supply +$1,452M since last report"
   }
  ],
  "compared_to": "2026-12-08"
