@@ -1,17 +1,17 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24 00:57 CT",
- "generated_ts": 1798095435,
+ "generated": "2026-12-24 08:39 CT",
+ "generated_ts": 1798123174,
  "kind": "snapshot",
  "btc": {
-  "price": 47589.61,
-  "change_24h": 0.7962097434028204,
-  "change_7d": 6.295971597590855,
-  "high_24h": 47922.25,
+  "price": 48278.4,
+  "change_24h": 3.7532053238247487,
+  "change_7d": 7.8344503175615365,
+  "high_24h": 48712.48,
   "low_24h": 46073.1,
-  "sma20": 46445.1635,
-  "sma50": 57096.26440000001,
-  "sma200": 68501.39555,
+  "sma20": 46485.488,
+  "sma50": 57112.3942,
+  "sma200": 68505.428,
   "trend": "Mixed / range",
   "supports": [
    45617.02,
@@ -1294,187 +1294,187 @@
    {
     "time": 1798070400,
     "open": 47002.85,
-    "high": 47922.25,
+    "high": 48712.48,
     "low": 46850,
-    "close": 47562.6
+    "close": 48369.09
    }
   ],
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095435,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123174,
   "source": "Coinbase Exchange public API"
  },
  "market": {
-  "total_mcap": 1772577827420.326,
-  "mcap_change_24h": -1.8548744532087424,
-  "btc_dominance": 53.88795704886955,
-  "eth_dominance": 10.598542920645698,
+  "total_mcap": 1798987337369.2349,
+  "mcap_change_24h": -0.3865486675748983,
+  "btc_dominance": 54.05777554613231,
+  "eth_dominance": 10.64361075030381,
   "top10": [
    {
     "rank": 1,
     "mcap_rank": 1,
     "symbol": "BTC",
     "name": "Bitcoin",
-    "price": 47526,
-    "change_24h": 0.72881,
-    "change_7d": 6.152,
-    "mcap": 956426121835
+    "price": 48334,
+    "change_24h": 4.20768,
+    "change_7d": 6.6169,
+    "mcap": 972695855431
    },
    {
     "rank": 2,
     "mcap_rank": 2,
     "symbol": "ETH",
     "name": "Ethereum",
-    "price": 1538.05,
-    "change_24h": 1.11152,
-    "change_7d": 10.6202,
-    "mcap": 188153149451
+    "price": 1564.53,
+    "change_24h": 5.02672,
+    "change_7d": 8.8371,
+    "mcap": 191391878988
    },
    {
     "rank": 3,
     "mcap_rank": 5,
     "symbol": "BNB",
     "name": "BNB",
-    "price": 455.81,
-    "change_24h": 1.35924,
-    "change_7d": 5.4869,
-    "mcap": 59942931050
+    "price": 462.32,
+    "change_24h": 3.56816,
+    "change_7d": 6.3731,
+    "mcap": 60799158458
    },
    {
     "rank": 4,
     "mcap_rank": 6,
     "symbol": "XRP",
     "name": "XRP",
-    "price": 0.784521,
-    "change_24h": 2.40248,
-    "change_7d": 5.6106,
-    "mcap": 50010578194
+    "price": 0.794844,
+    "change_24h": 5.11694,
+    "change_7d": 3.6879,
+    "mcap": 50668634333
    },
    {
     "rank": 5,
     "mcap_rank": 7,
     "symbol": "SOL",
     "name": "Solana",
-    "price": 59.36,
-    "change_24h": 1.4621,
-    "change_7d": 7.4215,
-    "mcap": 35408094907
+    "price": 60.38,
+    "change_24h": 3.55225,
+    "change_7d": 6.2956,
+    "mcap": 36018204741
    },
    {
     "rank": 6,
     "mcap_rank": 9,
     "symbol": "TRX",
     "name": "TRON",
-    "price": 0.285276,
-    "change_24h": 0.43074,
-    "change_7d": 2.0839,
-    "mcap": 27130502348
+    "price": 0.285053,
+    "change_24h": 0.95199,
+    "change_7d": 1.8801,
+    "mcap": 27109325399
    },
    {
     "rank": 7,
     "mcap_rank": 10,
     "symbol": "HYPE",
     "name": "Hyperliquid",
-    "price": 68.95,
-    "change_24h": 3.97578,
-    "change_7d": 5.0927,
-    "mcap": 16212473216
+    "price": 68.91,
+    "change_24h": 5.54937,
+    "change_7d": 5.9856,
+    "mcap": 16202445312
    },
    {
     "rank": 8,
     "mcap_rank": 11,
     "symbol": "ZEC",
     "name": "Zcash",
-    "price": 720.39,
-    "change_24h": 1.14554,
-    "change_7d": 10.3134,
-    "mcap": 12319201088
+    "price": 753.82,
+    "change_24h": 8.43515,
+    "change_7d": 13.4509,
+    "mcap": 12890840606
    },
    {
     "rank": 9,
     "mcap_rank": 12,
     "symbol": "LEO",
     "name": "LEO Token",
-    "price": 8.93,
-    "change_24h": -0.54191,
-    "change_7d": -2.8057,
-    "mcap": 8217993184
+    "price": 8.88,
+    "change_24h": -0.58135,
+    "change_7d": -1.3435,
+    "mcap": 8166239475
    },
    {
     "rank": 10,
     "mcap_rank": 13,
     "symbol": "DOGE",
     "name": "Dogecoin",
-    "price": 0.04990963,
-    "change_24h": 1.32588,
-    "change_7d": 11.4274,
-    "mcap": 7846022343
+    "price": 0.050142,
+    "change_24h": 3.20698,
+    "change_7d": 9.171,
+    "mcap": 7882545700
    }
   ],
   "sector_leaders": [
    {
-    "name": "Launchpad",
-    "change_24h": 7.75973594536494
-   },
-   {
     "name": "AI Agents",
-    "change_24h": 7.041494747133389
+    "change_24h": 8.912159276741589
    },
    {
-    "name": "AI Applications",
-    "change_24h": 5.734570979443763
+    "name": "Launchpad",
+    "change_24h": 8.782756106702712
    },
    {
-    "name": "Automated Market Maker (AMM)",
-    "change_24h": 5.37410544798594
+    "name": "Zero Knowledge (ZK)",
+    "change_24h": 7.731082348128422
+   },
+   {
+    "name": "Privacy Coins",
+    "change_24h": 7.459863532195706
    }
   ],
   "sector_laggards": [
    {
     "name": "Tokenized Private Credit",
-    "change_24h": -0.8118224535718347
+    "change_24h": -0.7692555554864327
    },
    {
     "name": "Yield-Bearing Tokens",
-    "change_24h": -0.3925584098466983
-   },
-   {
-    "name": "Tokenized Assets",
-    "change_24h": -0.01238587051418765
+    "change_24h": -0.16176467019435167
    },
    {
     "name": "The Boy\u2019s Club",
-    "change_24h": 0.02695892875432919
+    "change_24h": -0.07592684918290903
+   },
+   {
+    "name": "Tokenized Assets",
+    "change_24h": -0.024425242034891843
    }
   ],
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095436,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123174,
   "source": "CoinGecko free API"
  },
  "derivatives": {
   "fallback_reason": "Binance: HTTP Error 451: ; Bybit: HTTP Error 403: Forbidden",
   "venue": "OKX",
-  "funding_rate_pct": 0.00374715049245,
+  "funding_rate_pct": 0.01,
   "funding_interval": "8h (OKX BTC-USDT perp)",
-  "oi_usd": 2297541908.7476,
-  "oi_change_pct": 1.2725097623314863,
+  "oi_usd": 2398422417.9132,
+  "oi_change_pct": 5.719184841643177,
   "oi_scope": "OKX all BTC contracts, daily",
   "liq": {
-   "long_usd": 403946.4312599999,
-   "short_usd": 144192.4626,
+   "long_usd": 835648.9079300005,
+   "short_usd": 20979.308689999998,
    "count": 100,
-   "since": "Dec 24 00:17 CT",
+   "since": "Dec 24 08:30 CT",
    "scope": "OKX BTC-USDT perp only, most recent liquidation orders the free API returns (partial sample, not market-wide)"
   },
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095437,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123175,
   "source": "OKX public API"
  },
  "flows": {
-  "stablecoin_supply": 278185701216.92,
-  "stablecoin_change_7d": -1698936493.080017,
+  "stablecoin_supply": 278187427615.47,
+  "stablecoin_change_7d": -1697210094.5300293,
   "stablecoin_series": [
    {
     "time": 1795564800,
@@ -1594,7 +1594,7 @@
    },
    {
     "time": 1798070400,
-    "value": 278185701216.92
+    "value": 278187427615.47
    }
   ],
   "etf": {
@@ -1602,8 +1602,8 @@
    "reason": "No free, key-less, reliable source for daily spot BTC ETF flows (Farside blocks scraping; others need keys)."
   },
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095437,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123175,
   "source": "DefiLlama stablecoins API"
  },
  "fng": {
@@ -1612,26 +1612,26 @@
   "yesterday": 10,
   "week_ago": 8,
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095437,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123176,
   "source": "alternative.me"
  },
  "calendar": {
   "events": [],
   "note": "Hand-maintained. date/time are ET as published; 'utc' is what the site displays (converted to viewer's local time). Add CPI/jobs dates from bls.gov/schedule; only confirmed dates belong here.",
   "status": "ok",
-  "fetched": "2026-12-24 00:57 CT",
-  "fetched_ts": 1798095437,
+  "fetched": "2026-12-24 08:39 CT",
+  "fetched_ts": 1798123176,
   "source": "hand-maintained macro_calendar.json"
  },
  "changes": [
   {
    "dir": "up",
-   "text": "BTC $47,590, +1.32% vs last report ($46,968)"
+   "text": "BTC $48,278, +2.79% vs last report ($46,968)"
   },
   {
    "dir": "up",
-   "text": "Total market cap +0.95%; BTC dominance +0.09 pts to 53.9%"
+   "text": "Total market cap +2.46%; BTC dominance +0.26 pts to 54.1%"
   },
   {
    "dir": "up",
@@ -1639,11 +1639,11 @@
   },
   {
    "dir": "flat",
-   "text": "Funding +0.0098% \u2192 +0.0037%"
+   "text": "Funding +0.0098% \u2192 +0.0100%"
   },
   {
    "dir": "dn",
-   "text": "Stablecoin supply -$320M since last report"
+   "text": "Stablecoin supply -$319M since last report"
   }
  ],
  "compared_to": "2026-12-23"
